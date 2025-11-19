@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(34, 31, 31);
+}
+.div1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;;
+    margin-top: 2rem;
+}
+.div1 h2{
+    color: rgb(245, 46, 89);   
+}
+.div1 input{
+    background-color: rgb(43, 42, 42);
+    border: none;
+    height: 30px;
+    width: 300px;
+    border-radius: 1rem;
+    text-align: center;
+    outline: none;
+}
+.div1 a{
+    color: rgb(56, 52, 52);
+    font-weight: bolder;
+    padding-right: 3rem;
+    cursor: pointer;
+}
+.div1 a:hover{
+    color: rgb(248, 43, 128);
+}
+.div1 button{
+    background-color: rgb(43, 42, 42);
+    border: none;
+    width: 120px;
+    height: 40px;
+    border-radius: 1.5rem;
+    color: rgb(78, 75, 75);
+    font-weight: bolder;
+    position: relative;
+    padding-right: 1rem;
+    cursor: wait;
+}
+.div1 button:hover{
+    background-color: rgb(250, 39, 85);
+    color: white;
+}
+.div1 #im{
+    border-radius:2rem;
+    height: 30px;
+    /* margin-top: 12px; */
+    position: absolute;
+    top: 6px;
+}
+#icnSearch{
+    color: rgb(65, 63, 63);
+    position: absolute;
+    padding-left: 10px;
+    padding-top: 8px;
+}
+.main{
+    background-color: rgb(46, 44, 44);
+    width: 82rem;
+    height: 92rem;
+    margin: auto;
+    /* margin-bottom: 2rem; */
+    border-radius: 1rem;
+    padding-top: 5vh;
+    overflow: auto;
+}
+#Mdiv1{
+    background-image: url(game.jpg);
+    height: 300px;
+    width: 79rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+    background-position: bottom;
+    /* margin-top: 2rem; */
+    border-radius: 2rem;
+}
+#Mdiv1 p{
+    padding-top: 3rem;
+    color: rgb(216, 203, 203);
+    margin-left: 3rem;
+    font-weight: bolder;
+    line-height: 3rem;
+    width: 200px;
+}
+#Mdiv1 h1{
+    color: white;
+    font-size: 40px;
+    width: 500px;
+    margin-left: 3rem;
+    line-height: 3rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#Mdiv1 button{
+    background-color: rgb(252, 79, 107);
+    border: none;
+    color: white;
+    margin-left: 3rem;
+    height: 40px;
+    width: 130px;
+    border-radius: 2rem;
+    margin-top: 20px;
+    cursor: wait;
+}
+#Mdiv1 button:hover{
+    border:1px solid rgb(250, 68, 98);
+    color: rgb(255, 72, 102);
+    background: transparent;
+}
+#Mdiv2{
+    background-color: rgb(31, 29, 29);
+    width: 79rem;
+    /* height: 500px; */
+    margin: auto;
+    margin-top: 2rem;
+    border-radius: 2rem;
+
+    color: white;
+    /* overflow:auto; */
+    /* display: flex;
+    flex-direction:row; */
+    
+}
+#Mdiv2 h2{
+    /* margin-top: 4rem; */
+    padding-top: 1rem;
+    margin-left: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#cardimg{
+    margin: 1rem;
+    width: 250px;
+    border-radius: 1rem;
+}
+
+.cardscontainer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 1cm;
+}
+.gamecard{
+    background-color: rgb(49, 47, 47);
+    height: 270px;
+    width: 280px;
+    border-radius: 1rem;
+    /* margin-right: 15px; */
+    margin: 8px;
+    display: flex;
+    flex-direction: column;
+}
+#content{
+    display: flex; 
+    justify-content: space-between; 
+    /* flex-wrap: wrap; */
+    width: 250px;
+    margin-left: 1rem;
+}
+#a{
+    color: rgb(136, 130, 130);
+}
+#btn1{
+    position: absolute;
+    text-align: center;
+    margin-left: 500px;
+    margin-top: 37rem;
+    border-radius: 2rem;
+    border: none;
+    background-color: rgb(253, 62, 94);
+    color: white;
+    height: 40px;
+    width: 200px;
+    cursor: wait;
+    /* box-sizing: content-box; */
+}
+#btn1:active{
+    border:1px solid rgb(250, 68, 98);
+    color: rgb(255, 72, 102);
+    background: transparent;
+}
+#Mdiv3{
+    background-color: rgb(31, 29, 29);
+    width: 79rem;
+    height: 360px;
+    margin: auto;
+    margin-top: 3rem;
+    border-radius: 2rem;
+    color: white;
+}
+#Mdiv3 h2{
+    padding-top: 1rem;
+    margin-left: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.librarycontainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-left: 2rem;
+    width: 1000px;
+    margin-left: 10rem;
+    margin-top: -4rem;
+    text-align: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.libraryimg img{
+    height: 80px;
+    width: 120px;
+    margin-top: 2rem;
+    margin-left: 3rem;
+    border-radius: 1rem;
+}
+.librarycontainer button{
+    border-color: rgb(56, 55, 55);
+    color: rgb(87, 84, 84);
+    border-radius: 1rem;
+    background: transparent;
+    width: 130px;
+    cursor:help;
+}
+.librarycontainer button:hover{
+    border:1px solid rgb(250, 68, 98);
+    color: rgb(255, 72, 102);
+    background: transparent;
+}
+#btn2{
+    position: absolute;
+    text-align: center;
+    margin-left: 540px;
+    margin-top: 2rem;
+    border-radius: 2rem;
+    border: none;
+    background-color: rgb(253, 62, 94);
+    color: white;
+    height: 40px;
+    width: 200px;
+    cursor: wait;
+}
+#btn2:active{
+    border:1px solid rgb(250, 68, 98);
+    color: rgb(255, 72, 102);
+    background: transparent;
+}
+#last{
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-top: 1rem;
+    line-height: 5px;
+}
